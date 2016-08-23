@@ -9,12 +9,15 @@ Therefore URH comes with a powerful decoding component. You can access it via ``
 
 A decoding consists of (at least one) primitives that are chained together and processed based on their position in the list from top to bottom. You can add primitives by drag&drop.
 
-You can preview your the effect of your decoding with the fields in the lower area of the dialog. This way you can make experiments without leaving the dialog.
+You can preview the effect of your decoding with the fields in the lower area of the dialog. This way you can make experiments without leaving the dialog.
 
 ## Use external program
-Have a very though encoding and cant find a way to build it with the given primitives? No worries! You can program your decoding in your favored language and use it right in URH! 
+Have a very though encoding and can't find a way to build it with the given primitives? No worries! You can program your decoding in your favored language and use it right in URH! 
 
 ### Interface
+The interface for your external program is simple:
+* Read the input as string ('11000') from STDIN
+* Write the result to STDOUT
 
 ### Example
 Consider this example C program:
