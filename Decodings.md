@@ -16,7 +16,7 @@ Have a very though encoding and can't find a way to build it with the given prim
 
 ### Interface
 The interface for your external program is simple:
-* Read the input as string ( e.g. '11000') from STDIN
+* Read the input as string ( e.g. '11000') as command line argument
 * Write the result to STDOUT
 
 ### Example
