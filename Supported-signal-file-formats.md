@@ -4,3 +4,4 @@ You may have signals on your local hardware, that were not recorded with URH. Th
 * ```.complex16u ``` using two *unsigned* 8 Bit integers for I and Q
 * ```.complex16s ``` using two *signed* 8 Bit integers for I and Q
 * ``` .wav ``` files may be imported as well, but are generally __not__ recommended.
+Consider the following wave format: "_RIFF (little-endian) data, WAVE audio, Microsoft PCM, 8 bit, mono_" (also used by Gnuradio).
