@@ -2,7 +2,7 @@
 ------------|--------------|--------------------|-----------------------------
 HackRF      | RX/TX        | yes                | yes
 RTLSDR      | RX           | yes                | yes
-RTLSDR (TCP)| RX           | yes (beta)         | no
+RTLSDR (TCP)| RX           | yes                | no
 USRP N-series      | RX/TX        | no (planned)       | yes
 USRP B/X-series    | RX/TX        | no (planned)       | yes
 BladeRF     | RX/TX        | no                 | yes
