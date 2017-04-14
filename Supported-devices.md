@@ -9,7 +9,7 @@ BladeRF     | RX/TX        | :x:                 | :white_check_mark:
 FUNcube     | RX           | :x:                 | :white_check_mark:
 SDRPlay     | RX           | :x:                 | :white_check_mark:
 AirSpy      | RX           | :x: (planned)       | :white_check_mark:
-LimeSDR     | RX/TX        | :x: (planned)       | :x: (planned)
+LimeSDR     | RX/TX        | ✅ :       | :x:
 YARD Stick One | RX/TX     | :x: (we will evaluate) | :x:
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
