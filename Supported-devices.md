@@ -11,7 +11,7 @@ SDRPlay     | RX           | :x:                 | :white_check_mark: (Gnuradio)
 AirSpy R2   | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 AirSpy Mini | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :white_check_mark:     | :x:
-YARD Stick One | TX     | :x: | :white_check_mark: (RfCat)
+YARD Stick One | RX/TX     | :x: | :white_check_mark: (RfCat, only TX)
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
 
