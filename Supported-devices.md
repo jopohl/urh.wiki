@@ -3,8 +3,8 @@
 HackRF      | RX/TX        | :white_check_mark: | :white_check_mark: (Gnuradio)
 RTLSDR      | RX           | :white_check_mark: | :white_check_mark: (Gnuradio)
 RTLSDR (TCP)| RX           | :white_check_mark: | :x:
-USRP N-series      | RX/TX        | :x: (planned)       | :white_check_mark: (Gnuradio)
-USRP B/X-series    | RX/TX        | :x: (planned)       | :white_check_mark: (Gnuradio)
+USRP N-series      | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
+USRP B/X-series    | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
 BladeRF     | RX/TX        | :x:                 | :white_check_mark: (Gnuradio)
 FUNcube     | RX           | :x:                 | :white_check_mark: (Gnuradio)
 SDRPlay     | RX           | :x:                 | :white_check_mark: (Gnuradio)
