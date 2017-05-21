@@ -15,3 +15,16 @@ YARD Stick One | RX/TX     | :x: | :white_check_mark: (RfCat, only TX)
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
 
+Native device support is provided by C extensions and normally URH finds automatically all your installed SDR libraries and creates the corresponding native device extension. However, you can enforce enabling or disabling native extenions with the following flags
+
+| Device Extension        | Force enable           | Force disable  |
+| ------------- |-------------| -----|
+| AirSpy     | ``` --with-airspy ```| ``` --without-airspy ``` |
+| HackRF     | ``` --with-hackrf ```| ``` --without-hackrf ``` |
+| LimeSDR     | ``` --with-limesdr ```| ``` --without-limesdr ``` |
+| RTL-SDR     | ``` --with-rtlsdr ```| ``` --without-rtlsdr ``` |
+| USRP     | ``` --with-usrp ```| ``` --without-usrp ``` |
+
+For example, ``` python setup.py --with-hackrf --without-limesdr install```, will enforce installation with HackRF extension, but disable LimeSDR extension in any case. Other device extensions will be enabled if the corresponding library is found, as is the default for a device, when no flag is given.
+
+Note, you do not have to reinstall URH if you installed a new device library afterwards. You can rebuild native device extenions in GUI via __Options__ -> __Device__.
