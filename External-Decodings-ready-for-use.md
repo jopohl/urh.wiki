@@ -3,4 +3,4 @@ This page gives an overview of external decodings written by community members. 
 
 | Decoding | URL | Creator |
 | ------------- | ------------- | ------------- |
-|  CC1101 FEC| https://github.com/SpaceTeddy/urh-cc1101_FEC_encode_decode_plugin  | @SpaceTeddy  
+|  CC1101 FEC| [GitHub Repo](https://github.com/SpaceTeddy/urh-cc1101_FEC_encode_decode_plugin)  | [SpaceTeddy](https://github.com/SpaceTeddy)  
