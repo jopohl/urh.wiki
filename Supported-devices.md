@@ -12,6 +12,7 @@ AirSpy R2   | RX           | :white_check_mark:     | :white_check_mark: (Gnurad
 AirSpy Mini | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :white_check_mark:     | :x:
 YARD Stick One | RX/TX     | :x: | :white_check_mark: (RfCat, only TX)
+DX Patrol (RTLSDR) | RX           | :white_check_mark: | :white_check_mark: (Gnuradio) 
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
 
