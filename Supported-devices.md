@@ -3,6 +3,7 @@
 HackRF      | RX/TX        | :white_check_mark: | :white_check_mark: (Gnuradio)
 RTLSDR      | RX           | :white_check_mark: | :white_check_mark: (Gnuradio)
 RTLSDR (TCP)| RX           | :white_check_mark: | :x:
+DX Patrol (RTLSDR) | RX           | :white_check_mark:       | :white_check_mark: (Gnuradio)
 USRP N-series      | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
 USRP B/X-series    | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
 BladeRF     | RX/TX        | :x:                 | :white_check_mark: (Gnuradio)
