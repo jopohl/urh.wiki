@@ -22,7 +22,7 @@ To enter the configuration dialog you can either
 The following dialog will show up:
 ![Checksum dialog](https://github.com/jopohl/urh/blob/master/doc/screenshots/checksum_dialog.png)
 
-In the above table you can configure your labels. As we have a label with type CHECKSUM the advanced settings on the bottom show up. Here we can set the options for the checksum. First you need to choose the __category__ of your checksum. The default is generic, where you can configure a CRC polynomial. If you have a protocol using [Wireless Short Packet Standard](http://hes-standards.org/doc/SC25_WG1_N1493.pdf) you can switch set category to __Wireless Short Packet (WSP)__ and the checksum configuration becomes this:
+In the above table you can configure your labels. As we have a label with type CHECKSUM the advanced settings on the bottom show up. Here we can set the options for the checksum. First you need to choose the __category__ of your checksum. The default is generic, where you can configure a CRC polynomial. If you have a protocol using [Wireless Short Packet Standard](http://hes-standards.org/doc/SC25_WG1_N1493.pdf) you can switch category to __Wireless Short Packet (WSP)__ and the checksum configuration becomes this:
 
 ![Checksum dialog wsp](https://github.com/jopohl/urh/blob/master/doc/screenshots/checksum_dialog_wsp.png)
 
