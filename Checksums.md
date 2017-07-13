@@ -30,7 +30,7 @@ This is mostly self-explanatory, so we take a deeper look at the __generic__ cat
 
 ![Checksum dialog generic](https://github.com/jopohl/urh/blob/master/doc/screenshots/checksum_dialog_generic.png)
 
-In this example we use the predefined CC1101 CRC type. When selecting a CRC type, the CRC polynomial, start value and final XOR will get updated accordingly. Of course, you can edit them manually if to predefined CRC fits to your protocol.
+In this example we use the predefined CC1101 CRC preset. When selecting a CRC preset, the CRC polynomial, start value and final XOR will get updated accordingly. Of course, you can edit them manually if no predefined CRC fits to your protocol.
 
 Last thing we need to configure are the data ranges over which the CRC gets calculated. Often, you will get away with one range. When creating a new label with field type CHECKSUM the start value of the first range will be intially set to:
 1. End of synchronization label (if any) + 1
