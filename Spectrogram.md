@@ -1,7 +1,7 @@
 # Spectrogram View
 _New in Version 1.8_
 
-With the spectogram you can view the frequency spectrum of your signal during time. Simply use this feature via ``` Signal View -> Spectrogram ``` as shown below.
+With the spectrogram you can view the frequency spectrum of your signal during time. Simply use this feature via ``` Signal View -> Spectrogram ``` as shown below.
 
 ![Spectrogram](https://github.com/jopohl/urh/blob/master/doc/screenshots/spectrogram.png)
 
