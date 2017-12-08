@@ -5,7 +5,7 @@ Wireless protocols may use sophisticated encodings to prevent transmission error
 ## Edit decodings
 Therefore URH comes with a powerful decoding component. You can access it via ```Edit -> Decoding ``` from the main menu or by selecting ``` ... ``` as decoding in the analysis tab. This will open the **decoding dialog**:
 
-![Decoding dialog](https://github.com/jopohl/urh/blob/master/doc/screenshots/decoding_1.png)
+![Decoding dialog](https://github.com/jopohl/urh/blob/master/data/screenshots/decoding_1.png)
 
 A decoding consists of (at least one) primitives that are chained together and processed based on their position in the list from top to bottom. You can add primitives by drag&drop.
 
@@ -75,10 +75,10 @@ Can you guess what it does? Let's find out!
 
 Assume you have compiled your program called it ```test``` and dropped it in ```/tmp ```. You can use it as an external encoding in URH like this:
 
-![Decoding dialog](https://github.com/jopohl/urh/blob/master/doc/screenshots/decoding_2.png)
+![Decoding dialog](https://github.com/jopohl/urh/blob/master/data/screenshots/decoding_2.png)
 
 Simple, isn't it? As you see from the sample output, the decoding triples a zero and doubles a one. Finally, save your decoding using the ``` Save as... ``` button.
 
 ## Choose decoding
 To apply your crafted decoding to your data, just select the messages you want to set it for (Ctrl+A for all) and use the selection in the analysis tab:
-![Choose decoding](https://github.com/jopohl/urh/blob/master/doc/screenshots/choose_decoding.png)
+![Choose decoding](https://github.com/jopohl/urh/blob/master/data/screenshots/choose_decoding.png)
