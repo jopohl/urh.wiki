@@ -8,7 +8,7 @@ USRP N-series      | RX/TX        | :white_check_mark:       | :white_check_mark
 USRP B/X-series    | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
 BladeRF     | RX/TX        | :x:                 | :white_check_mark: (Gnuradio)
 FUNcube     | RX           | :x:                 | :white_check_mark: (Gnuradio)
-SDRPlay     | RX           | :x:                 | :white_check_mark: (Gnuradio)
+SDRPlay     | RX           | :warning: (WIP)                 | :white_check_mark: (Gnuradio)
 AirSpy R2   | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 AirSpy Mini | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :white_check_mark:     | :x:
