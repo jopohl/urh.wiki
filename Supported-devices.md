@@ -8,7 +8,7 @@ USRP N-series      | RX/TX        | :white_check_mark:       | :white_check_mark
 USRP B/X-series    | RX/TX        | :white_check_mark:       | :white_check_mark: (Gnuradio)
 BladeRF     | RX/TX        | :x:                 | :white_check_mark: (Gnuradio)
 FUNcube     | RX           | :x:                 | :white_check_mark: (Gnuradio)
-SDRPlay     | RX           | :warning: (WIP)                 | :white_check_mark: (Gnuradio)
+SDRPlay     | RX           | :white_check_mark:               | :white_check_mark: (Gnuradio)
 AirSpy R2   | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 AirSpy Mini | RX           | :white_check_mark:     | :white_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :white_check_mark:     | :x:
@@ -24,6 +24,7 @@ Native device support is provided by C extensions and normally URH finds automat
 | HackRF     | ``` --with-hackrf ```| ``` --without-hackrf ``` |
 | LimeSDR     | ``` --with-limesdr ```| ``` --without-limesdr ``` |
 | RTL-SDR     | ``` --with-rtlsdr ```| ``` --without-rtlsdr ``` |
+| SDRplay    | ``` --with-sdrplay ```| ``` --without-sdrplay ``` |
 | USRP     | ``` --with-usrp ```| ``` --without-usrp ``` |
 
 For example, ``` python setup.py --with-hackrf --without-limesdr install```, will enforce installation with HackRF extension, but disable LimeSDR extension in any case. Other device extensions will be enabled if the corresponding library is found, as is the default for a device, when no flag is given.
