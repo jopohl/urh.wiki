@@ -11,3 +11,11 @@ First we start as usual by capturing messages with a Software Defined Radio and 
 
 [[images/simulator_analysis.png]]
 
+Now, move to the Simulator Tab and drop your protocol from the tree view on the left to the flow graph on the right. You will see the logical flow of your messages as shown in the below image.
+
+[[images/simulator_overview.png]]
+
+## Configuring the flow graph
+Next, we want to configure the flow graph to match our use case. Simply __right click__ on a message in the flow graph to edit it's __source__ and __destination__ message source. You can choose any participant that you have defined in project settings. For convenience, you can also configure available participants in the __Participants__ tab located on the most right of the __Flow Graph__ tab.
+
+
