@@ -9,5 +9,5 @@ This is were the Simulator tab comes into play. Here you can configure label val
 ## Getting started
 First we start as usual by capturing messages with a Software Defined Radio and label the data in Analysis tab (see below).
 
-
+[[images/simulator_analysis.png]]
 
