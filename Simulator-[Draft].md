@@ -37,3 +37,18 @@ Using the table on the bottom of the Simulator tab you can define how the values
 * __Formula__ allows you to calculate a value based on previous messages. You can write arbitrary python expressions here and refer to previous label values e.g. with ``` item1.sequence_number + 1```. This will insert the value of the first message's sequence number (which may be a live input) incremented by one. This way to can refer to previous values and manipulate them as desired. 
 * __External program__ is useful when you have an external program (e.g. AES encryption) that produces the desired value for a label. When called during simulation, your external program will get all previously received and sent messages for the certain participant. These messages will be passed to STDIN of your program.
 * __Random value__ will insert a random value from a customizable range.
+
+## Starting the simulation
+Once everything is configured, you can click the __Simulate...__ button on the bottom left of the Simulator tab. This will bring up the __simulation dialog__:
+
+[[images/simulator_dialog.png]] 
+
+Before starting the simulation, you should configure a SDR for receiving and transmitting in the __RX settings__ and __TX settings__ tab, respectively.
+
+During simulation, the currently captured signal will be shown under __RX status__ so you can quickly debug RX issues. This capture is limited in size, if you want to capture everything simply check the __Capture complete RX__ checkbox,  but be aware that this will constantly use more and more RAM. With the save button on the right you can save the current capture to further investigate it in Interpretation.
+
+To start the simulation use the __Start__ button at the bottom of the dialog. During simulation you will see a log what is currently happening and be informed e.g. about mismatching constant values like shown below:
+
+[[images/simulator_log.png]] 
+
+After simulation, you will find the transcript in the __Transcript__ tab located at the left of the Simulator tab. You can also save this transcript or open in directly in Analysis for further investigations.
