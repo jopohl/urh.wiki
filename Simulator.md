@@ -7,7 +7,7 @@ There are protocols where it is not enough to fire a bunch of fuzzed packets aga
 This is were the Simulator tab comes into play. Here you can configure label values to be learned during simulation time and even apply formulas to these values or get them from external programs. We will explore the features of the Simulator tab based on the challenge response procedure between a smart home central and a wireless remote control.
 
 ## Getting started
-First we start as usual by capturing messages with a Software Defined Radio and label the data in Analysis tab (see below).
+First we start as usual by capturing messages with a Software Defined Radio and label the data in Analysis tab (see below). Of course, you can edit the labels later in the Simulator tab but the protocols from Analysis are useful for bootstrapping.
 
 [[images/simulator_analysis.png]]
 
@@ -51,4 +51,4 @@ To start the simulation use the __Start__ button at the bottom of the dialog. Du
 
 [[images/simulator_log.png]] 
 
-After simulation, you will find the transcript in the __Transcript__ tab located at the left of the Simulator tab. You can also save this transcript or open in directly in Analysis for further investigations.
+After simulation, you will find the transcript in the __Transcript__ tab located at the left of the Simulator tab. You can also save this transcript or open it directly in Analysis for further investigations.
