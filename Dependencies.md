@@ -10,4 +10,4 @@ Below you find required and optional dependencies for Universal Radio Hacker.
 | C++ Compiler | libsdrplay (for native SDRplay support) |
 | | rfcat (for RfCat plugin to send e.g. with YardStick One) |
 |   | gnuradio / gnuradio-osmosdr (for GNU Radio device backends)  |
-|   | pyaudio (for SoundCard support) |
+|   | python-pyaudio (for SoundCard support) |
