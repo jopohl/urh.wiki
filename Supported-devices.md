@@ -21,6 +21,7 @@ Native device support is provided by C extensions and normally URH finds automat
 | Device Extension        | Force enable           | Force disable  |
 | ------------- |-------------| -----|
 | AirSpy     | ``` --with-airspy ```| ``` --without-airspy ``` |
+| BladeRF     | ``` --with-bladerf ```| ``` --without-bladerf ``` |
 | HackRF     | ``` --with-hackrf ```| ``` --without-hackrf ``` |
 | LimeSDR     | ``` --with-limesdr ```| ``` --without-limesdr ``` |
 | RTL-SDR     | ``` --with-rtlsdr ```| ``` --without-rtlsdr ``` |
