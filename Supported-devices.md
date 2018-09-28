@@ -16,7 +16,7 @@ YARD Stick One | RX/TX     | :x: | :heavy_check_mark: (RfCat, only TX)
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
 
-Native device support is provided by C extensions and normally URH finds automatically all your installed SDR libraries and creates the corresponding native device extension. However, you can enforce enabling or disabling native extensions with the following flags:
+Native device support is provided by C extensions and normally URH finds automatically all your installed SDR libraries and creates the corresponding native device extension. You can, however, enforce enabling or disabling native extensions with the following flags:
 
 | Device Extension        | Force enable           | Force disable  |
 | ------------- |-------------| -----|
