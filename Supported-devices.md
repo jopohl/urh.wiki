@@ -1,17 +1,17 @@
 **Device**  | Capabilities | **Native support** | **External backend support**
 ------------|--------------|--------------------|-----------------------------
+AirSpy Mini | RX           | :heavy_check_mark:     | :heavy_check_mark: (Gnuradio)
+AirSpy R2   | RX           | :heavy_check_mark:     | :heavy_check_mark: (Gnuradio)
+BladeRF     | RX/TX        | :heavy_check_mark:                 | :heavy_check_mark: (Gnuradio)
+DX Patrol (RTLSDR) | RX           | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
+FUNcube     | RX           | :x:                 | :heavy_check_mark: (Gnuradio)
 HackRF      | RX/TX        | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
+LimeSDR     | RX/TX        | :heavy_check_mark:     | :x:
 RTLSDR      | RX           | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
 RTLSDR (TCP)| RX           | :heavy_check_mark: | :x:
-DX Patrol (RTLSDR) | RX           | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
+SDRPlay     | RX           | :heavy_check_mark:               | :heavy_check_mark: (Gnuradio)
 USRP N-series      | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 USRP B/X-series    | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
-BladeRF     | RX/TX        | :heavy_check_mark:                 | :heavy_check_mark: (Gnuradio)
-FUNcube     | RX           | :x:                 | :heavy_check_mark: (Gnuradio)
-SDRPlay     | RX           | :heavy_check_mark:               | :heavy_check_mark: (Gnuradio)
-AirSpy R2   | RX           | :heavy_check_mark:     | :heavy_check_mark: (Gnuradio)
-AirSpy Mini | RX           | :heavy_check_mark:     | :heavy_check_mark: (Gnuradio)
-LimeSDR     | RX/TX        | :heavy_check_mark:     | :x:
 YARD Stick One | RX/TX     | :x: | :heavy_check_mark: (RfCat, only TX)
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
