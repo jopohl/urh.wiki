@@ -7,6 +7,7 @@ DX Patrol (RTLSDR) | RX           | :heavy_check_mark:       | :heavy_check_mark
 FUNcube     | RX           | :x:                 | :heavy_check_mark: (Gnuradio)
 HackRF      | RX/TX        | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :heavy_check_mark:     | :x:
+PlutoSDR      | RX/TX        | :heavy_check_mark: | :x:
 RTLSDR      | RX           | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
 RTLSDR (TCP)| RX           | :heavy_check_mark: | :x:
 SDRPlay     | RX           | :heavy_check_mark:               | :heavy_check_mark: (Gnuradio)
@@ -24,6 +25,7 @@ Native device support is provided by C extensions and normally URH finds automat
 | BladeRF     | ``` --with-bladerf ```| ``` --without-bladerf ``` |
 | HackRF     | ``` --with-hackrf ```| ``` --without-hackrf ``` |
 | LimeSDR     | ``` --with-limesdr ```| ``` --without-limesdr ``` |
+| PlutoSDR | ``` --with-plutosdr ```| ``` --without-plutosdr ``` |
 | RTL-SDR     | ``` --with-rtlsdr ```| ``` --without-rtlsdr ``` |
 | SDRplay    | ``` --with-sdrplay ```| ``` --without-sdrplay ``` |
 | USRP     | ``` --with-usrp ```| ``` --without-usrp ``` |
