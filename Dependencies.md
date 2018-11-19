@@ -8,6 +8,7 @@ Below you find required and optional dependencies for Universal Radio Hacker.
 | python-zmq  | liblimesdr (for native LimeSDR support)  |
 | PyQt5  | libuhd (for native USRP suppport)  |
 | __For building:__ | libsdrplay (for native SDRplay support) |
-| C++ Compiler | rfcat (for RfCat plugin to send e.g. with YardStick One) |
-| Cython  | gnuradio / gnuradio-osmosdr (for GNU Radio device backends)  |
+| C++ Compiler | libiio (for native PlutoSDR support) |
+| Cython | rfcat (for RfCat plugin to send e.g. with YardStick One) |
+|   | gnuradio / gnuradio-osmosdr (for GNU Radio device backends)  |
 |   | python-pyaudio (for SoundCard support) |
