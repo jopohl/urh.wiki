@@ -1,8 +1,11 @@
 Below you find required and optional dependencies for Universal Radio Hacker.
 
+It is recommended to use **Python >= 3.5**. While URH should also work with Python 3.4, it is not officially supported.
+
+
 | Required | Optional |
 | ------------- | ------------- |
-|  Python 3.4+  | librtlsdr (for native RTL-SDR support)  |
+|  | librtlsdr (for native RTL-SDR support)  |
 | python-numpy  | libhackrf (for native HackRF support)  |
 | python-psutil  | libairspy (for native AirSPy support)  |
 | python-zmq  | liblimesdr (for native LimeSDR support)  |
