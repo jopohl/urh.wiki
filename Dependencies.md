@@ -6,8 +6,8 @@ It is recommended to use **Python >= 3.5**. While URH should also work with Pyth
 ##### Required dependencies
 * python-numpy
 * python-psutil
-* ~~python-zmq~~ (only for versions <=2.8.4)
 * PyQt5
+* ~~python-zmq~~ (only for versions <=2.8.4)
 
 
 ##### Build dependencies
