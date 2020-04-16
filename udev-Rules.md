@@ -1,43 +1,62 @@
-### AirSpy
-``` /etc/udev/rules.d/52-airspy.rules ```:
-```
-ATTR{idVendor}=="1d50", ATTR{idProduct}=="60a1", SYMLINK+="airspy-%k", TAG+="uaccess"
-```
+#### AirSpy
+<details>
+ <summary><tt>/etc/udev/rules.d/52-airspy.rules</tt></summary>
+  
+  ```
+  ATTR{idVendor}=="1d50", ATTR{idProduct}=="60a1", SYMLINK+="airspy-%k", TAG+="uaccess"
+  ```
+</details>
 
-### BladeRF
-```/etc/udev/rules.d/70-nuand-bladerf1.rules ```:
-``` 
+
+#### BladeRF
+<details>
+ <summary><tt>/etc/udev/rules.d/70-nuand-bladerf1.rules</tt></summary>
+  
+  ```
 # Nuand bladeRF
 ATTR{idVendor}=="2cf0", ATTR{idProduct}=="5246", TAG+="uaccess"
 
 # Nuand bladeRF, legacy VID/PID
 ATTR{idVendor}=="1d50", ATTR{idProduct}=="6066", TAG+="uaccess"
+  ```
+</details>
 
-```
-``` /etc/udev/rules.d/70-nuand-bladerf2.rules ```:
-```
+<details>
+ <summary><tt>/etc/udev/rules.d/70-nuand-bladerf2.rules</tt></summary>
+  
+  ```
 # Nuand bladeRF 2.0 micro
 ATTR{idVendor}=="2cf0", ATTR{idProduct}=="5250", TAG+="uaccess"
-```
-``` /etc/udev/rules.d/70-nuand-bootloader.rules```:
-```
+  ```
+</details>
+
+
+<details>
+ <summary><tt>/etc/udev/rules.d/70-nuand-bootloader.rules</tt></summary>
+  
+  ```
 # Cypress FX3 Bootloader, used by bladeRF in recovery mode
 ATTR{idVendor}=="04b4", ATTR{idProduct}=="00f3", TAG+="uaccess"
-```
+  ```
+</details>
 
-### HackRF
-``` /etc/udev/rules.d/53-hackrf.rules ```:
-```
+#### HackRF
+<details>
+ <summary><tt>/etc/udev/rules.d/53-hackrf.rules</tt></summary>
+  
+  ```
 ATTR{idVendor}=="1d50", ATTR{idProduct}=="604b", SYMLINK+="hackrf-jawbreaker-%k", TAG+="uaccess"
 ATTR{idVendor}=="1d50", ATTR{idProduct}=="6089", SYMLINK+="hackrf-one-%k", TAG+="uaccess"
 ATTR{idVendor}=="1d50", ATTR{idProduct}=="cc15", SYMLINK+="rad1o-%k", TAG+="uaccess"
 ATTR{idVendor}=="1fc9", ATTR{idProduct}=="000c", SYMLINK+="nxp-dfu-%k", TAG+="uaccess"
-```
+  ```
+</details>
 
-### LimeSDR
-``` /etc/udev/rules.d/64-limesuite.rules```:
-
-```
+#### LimeSDR
+<details>
+ <summary><tt>/etc/udev/rules.d/64-limesuite.rules</tt></summary>
+  
+  ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="04b4", ATTR{idProduct}=="8613", SYMLINK+="stream-%k", MODE="666"
 SUBSYSTEM=="usb", ATTR{idVendor}=="04b4", ATTR{idProduct}=="00f1", SYMLINK+="stream-%k", MODE="666"
 SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="601f", SYMLINK+="stream-%k", MODE="666"
@@ -45,19 +64,23 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="1d50", ATTR{idProduct}=="6108", SYMLINK+="str
 SUBSYSTEM=="xillybus", MODE="666", OPTIONS="last_rule"
 
 SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", MODE="0666", SYMLINK+="serial"
+  ```
+</details>
+
+#### PlutoSDR
+<details>
+ <summary><tt>/etc/udev/rules.d/90-libiio.rules</tt></summary>
+  
+  ```
+SUBSYSTEM=="usb", PROGRAM=="/bin/sh -c '/usr/bin/iio_info -s | grep %s{idVendor}:%s{idProduct}'", RESULT!="", MODE="666"  
 ```
+</details>
 
-### PlutoSDR
-``` /etc/udev/rules.d/90-libiio.rules ```:
-
-```
-SUBSYSTEM=="usb", PROGRAM=="/bin/sh -c '/usr/bin/iio_info -s | grep %s{idVendor}:%s{idProduct}'", RESULT!="", MODE="666"
-```
-
-### RTL-SDR
-``` /etc/udev/rules.d/10-rtl-sdr.rules ```:
-
-``` 
+#### RTL-SDR
+<details>
+ <summary><tt>/etc/udev/rules.d/10-rtl-sdr.rules</tt></summary>
+  
+  ```
 #
 # Copyright 2012-2013 Osmocom rtl-sdr project
 #
@@ -200,11 +223,14 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="1f4d", ATTRS{idProduct}=="d286", MODE:="066
 
 # PROlectrix DV107669 (FC0012)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="1f4d", ATTRS{idProduct}=="d803", MODE:="0666"
-```
+  ```
+</details>
 
-### USRP
-``` /etc/udev/rules.d/10-uhd-usrp.rules ```
-```
+#### USRP
+<details>
+ <summary><tt>/etc/udev/rules.d/10-uhd-usrp.rules</tt></summary>
+  
+  ```
 #
 # Copyright 2011,2015 Ettus Research LLC
 # Copyright 2018 Ettus Research, a National Instruments Company
@@ -224,4 +250,5 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="2500", ATTRS{idProduct}=="0021", MODE:="066
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="2500", ATTRS{idProduct}=="0022", MODE:="0666"
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="3923", ATTRS{idProduct}=="7813", MODE:="0666"
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="3923", ATTRS{idProduct}=="7814", MODE:="0666"
-```
+  ```
+</details>
