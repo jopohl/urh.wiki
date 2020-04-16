@@ -1,3 +1,6 @@
+If you run URH on _Linux_ and are unable to work with a SDR as a **non-root user** you probably miss the according udev rule for your SDR. You can find the rules for supported SDRs below. Simply create a file with the given name and put the content (_click filename to see content_) into the new file.
+
+**After** creating the udev rule(s), run ``` sudo udevadm control --reload-rules ``` and, subsequently, **reattach** your SDR to your computer.
 #### AirSpy
 <details>
  <summary><tt>/etc/udev/rules.d/52-airspy.rules</tt></summary>
