@@ -255,3 +255,9 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3923", ATTRS{idProduct}=="7813", MODE:="066
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="3923", ATTRS{idProduct}=="7814", MODE:="0666"
   ```
 </details>
+
+----
+
+In order to prevent rebooting, run ``` sudo udevadm control --reload-rules ``` after adding the rule(s).
+
+Finally, **unplug** your SDR (if connected) and **reattach** it.
