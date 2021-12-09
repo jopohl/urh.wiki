@@ -35,7 +35,7 @@ Using the table on the bottom of the Simulator tab you can define how the values
 * __Constant value__ will match against the defined value of the label. If the value does not match during simulation the message will not be accepted. You can configure the value in the __Messages__ tab on the right of the __Flow Graph__ tab.
 * __Live input__ will insert the value of the label during simulation time. This is especially useful if a value is not known beforehand e.g. a sequence number.
 * __Formula__ allows you to calculate a value based on previous messages. You can write arbitrary python expressions here and refer to previous label values e.g. with ``` item1.sequence_number + 1```. This will insert the value of the first message's sequence number (which may be a live input) incremented by one. This way to can refer to previous values and manipulate them as desired. 
-* __External program__ is useful when you have an external program (e.g. AES encryption) that produces the desired value for a label. When called during simulation, your external program will get all previously received and sent messages for the certain participant. These messages will be passed to STDIN of your program.
+* __External program__ is useful when you have an external program (e.g. AES encryption) that produces the desired value for a label. When called during simulation, your external program will get all previously received and sent messages for the certain participant. The messages and their directions will be passed to STDIN of your program.
 * __Random value__ will insert a random value from a customizable range.
 
 ## Starting the simulation
