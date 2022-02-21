@@ -1,7 +1,7 @@
 Below you find required and optional dependencies for Universal Radio Hacker.
 
 ##### Python version
-It is recommended to use **Python >= 3.5**. While URH should also work with Python 3.4, it is not officially supported.
+We recommend to use **Python >= 3.7**. While URH should also work with Python 3.4, 3.5 and 3.6 these versions are not officially supported.
 
 ##### Required dependencies
 * python-numpy
