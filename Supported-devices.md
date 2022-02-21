@@ -10,7 +10,7 @@ LimeSDR     | RX/TX        | :heavy_check_mark:     | :x:
 PlutoSDR      | RX/TX        | :heavy_check_mark: | :x:
 RTLSDR      | RX           | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
 RTLSDR (TCP)| RX           | :heavy_check_mark: | :x:
-SDRPlay     | RX           | :heavy_check_mark:               | :heavy_check_mark: (Gnuradio)
+SDRPlay     | RX           | :heavy_check_mark: (__only__ 2.13)              | :heavy_check_mark: (Gnuradio)
 USRP N-series      | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 USRP B/X-series    | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 YARD Stick One | RX/TX     | :x: | :heavy_check_mark: (RfCat, only TX)
