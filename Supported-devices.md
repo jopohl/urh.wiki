@@ -6,6 +6,7 @@ BladeRF     | RX/TX        | :heavy_check_mark:                 | :heavy_check_m
 DX Patrol (RTLSDR) | RX           | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 FUNcube     | RX           | :x:                 | :heavy_check_mark: (Gnuradio)
 HackRF      | RX/TX        | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
+rad1o       | RX/TX        | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
 LimeSDR     | RX/TX        | :heavy_check_mark:     | :x:
 PlutoSDR      | RX/TX        | :heavy_check_mark: | :x:
 RTLSDR      | RX           | :heavy_check_mark: | :heavy_check_mark: (Gnuradio)
