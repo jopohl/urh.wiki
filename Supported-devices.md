@@ -15,7 +15,7 @@ SDRPlay     | RX           | :heavy_check_mark: (__only__ v2.13 API)            
 USRP N-series      | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 USRP B/X-series    | RX/TX        | :heavy_check_mark:       | :heavy_check_mark: (Gnuradio)
 YARD Stick One | RX/TX     | :x: | :heavy_check_mark: (RfCat, only TX)
-Flipper Zero | RX/TX       | :x: | :heavy_check_mark: (.sub files, TX limited)
+Flipper Zero | RX/TX       | :x: | :heavy_check_mark: (.sub files, TX limited (Generator))
 
 _RX = SDR is able to receive, TX = SDR is able to transmit_
 
